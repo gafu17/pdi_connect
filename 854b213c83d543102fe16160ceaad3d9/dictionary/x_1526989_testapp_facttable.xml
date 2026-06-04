@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="7c6c65bc83d543102fe16160ceaad330" extends="task" label="FactTable" max_length="40" name="x_1526989_testapp_facttable" type="collection"/>
+</database>
